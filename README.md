@@ -1,32 +1,39 @@
-# ProdThinkPM
+# ProdThink PM
 
-Welcome to ProdThinkPM! This repository contains the source code and documentation for the ProdThinkPM project.
+> AI Product Management Playbook for builders, product managers, and founders.
 
-## About
+ProdThink PM is a public knowledge base for designing, evaluating, and shipping real AI products — from idea to workflow, from PRD to prototype, from agent design to product metrics.
 
-ProdThinkPM is a product thinking and project management tool designed to help teams collaborate and manage their projects effectively.
+## What I Build
 
-## Getting Started
+- AI Product Management Playbooks
+- Agent Product Design Frameworks
+- AI SaaS PRD Templates
+- AI Product Ideas & Opportunity Maps
+- Prompt Engineering Case Libraries
+- Content Platform & Workflow System Case Studies
 
-To get started with this project, follow these steps:
+## Core Belief
 
-1. Clone the repository
-2. Install dependencies
-3. Run the project locally
-4. Check the documentation for more details
+AI Product = Scenario × Workflow × Data × Model × Agent × Evaluation
 
-## Documentation
+Good AI products are not just chatbots.
+They are new workflows, new interfaces, and new human-AI collaboration systems.
 
-For detailed documentation, please refer to the docs directory or visit our official documentation site.
+## Featured Repositories
 
-## Contributing
+### AI PM Playbook
+A practical playbook for AI product managers: frameworks, PRD templates, agent design, evaluation, and case studies.
 
-We welcome contributions! Please see our CONTRIBUTING guidelines for more information on how to contribute to this project.
+### Awesome AI Product Ideas
+A curated list of AI product opportunities with scenarios, users, technical feasibility, and market potential.
 
-## License
+### Awesome GPT-Image-2 Prompts
+A visual prompt case library for AI image generation, UI mockups, posters, portraits, and creative production.
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+### Mancon
+A Nuxt full-stack content management platform case study covering RBAC, workflow, review process, dashboard, and deployment.
 
-## Support
+## Topics
 
-If you have any questions or need support, please open an issue in the repository or reach out to the project maintainers.
+AI PM · Agent Product · AI SaaS · Product Strategy · PRD · AI Evaluation · Prompt Engineering · Developer Tools · Content Platform
