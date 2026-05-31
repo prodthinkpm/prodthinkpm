@@ -110,7 +110,7 @@ Agent 设计        ████████████████░░░  [
     <img src="https://img.shields.io/badge/Email-prodthinkpm@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
     <a href="mailto:jichaosongg@outlook.com">
-    <img src="https://img.shields.io/badge/Email-prodthinkpm@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-jichaosongg@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
 </p>
 
